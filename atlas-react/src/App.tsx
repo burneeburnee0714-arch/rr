@@ -14,6 +14,7 @@ import ProjectDetail from "./pages/ProjectDetail";
 import Activity from "./pages/Activity";
 import Login from "./pages/Login";
 import RequireAuth from "./components/RequireAuth";
+import Register from "./pages/Register";
 
 const Page = ({ title }: { title: string }) => <h1>{title}</h1>;
 
@@ -21,6 +22,7 @@ export default function App() {
   return (
     <Routes>
   <Route path="/login" element={<Login />} />
+  <Route path="/register" element={<Register />} />
   <Route element={<RequireAuth />}>
     <Route element={<Layout />}>
       <Route path="/" element={<MyTasks />} />
